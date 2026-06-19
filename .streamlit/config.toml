@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#FF4B4B"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#262730"
+textColor = "#FAFAFA"
+font = "sans serif"
+
+[server]
+# Define a porta padrão se você não quiser que ele mude a cada execução
+port = 8501
+# Desativa o compartilhamento de estatísticas anônimas para o Streamlit
+gatherUsageStats = false
